@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estude Evelyn 💜</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  aspect-ratio: 1/1;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.2);
+}
+
+.hidden { display: none; }
+
+.content {
+  padding: 25px;
+  line-height: 1.6;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #ffd700;
+}
+
+button {
+  margin-top: 25px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Estude Evelyn</h1>
+  <p>Evelyn, esse conteúdo foi feito pra você dominar química de verdade 😎🔥</p>
+</header>
+
+<div id="menu" class="container">
+  <div class="card" onclick="abrir('apfq')">APFQ</div>
+  <div class="card" onclick="abrir('quimica')">Química</div>
+  <div class="card" onclick="abrir('pqo')">PQO</div>
+  <div class="card" onclick="abrir('peq')">PEQ</div>
+  <div class="card" onclick="abrir('micro')">Microbiologia</div>
+</div>
+
+<!-- APFQ -->
+<div id="apfq" class="hidden content">
+<h1>APFQ - Fundamentos da Química</h1>
+
+<h2>O que é matéria?</h2>
+<p>
+Matéria é tudo aquilo que possui massa e ocupa espaço. Isso significa que qualquer coisa que você possa tocar ou sentir é considerada matéria, incluindo o ar que respiramos.
+Além disso, a matéria pode ser classificada em substâncias puras (como água destilada) e misturas (como o ar).
+</p>
+
+<h2>Estados físicos da matéria</h2>
+<p>
+A matéria pode existir em três estados principais, dependendo da quantidade de energia presente:
+</p>
+<ul>
+<li><b>Sólido:</b> partículas muito próximas e organizadas. Ex: gelo.</li>
+<li><b>Líquido:</b> partículas mais soltas. Ex: água.</li>
+<li><b>Gasoso:</b> partículas muito afastadas. Ex: vapor.</li>
+</ul>
+
+<h2>Mudanças de estado</h2>
+<p>
+As mudanças acontecem quando a matéria ganha ou perde calor:
+</p>
+<ul>
+<li><b>Fusão:</b> gelo derretendo.</li>
+<li><b>Evaporação:</b> água virando vapor.</li>
+<li><b>Condensação:</b> vapor virando água.</li>
+<li><b>Solidificação:</b> água virando gelo.</li>
+</ul>
+
+<h2>Propriedades da matéria</h2>
+<p>
+As propriedades ajudam a identificar as substâncias:
+</p>
+<ul>
+<li><b>Físicas:</b> cor, cheiro, densidade.</li>
+<li><b>Químicas:</b> capacidade de reagir com outras substâncias.</li>
+</ul>
+
+<button onclick="voltar()">Voltar</button>
+</div>
+
+<!-- QUIMICA -->
+<div id="quimica" class="hidden content">
+<h1>Química Geral</h1>
+
+<h2>Átomo</h2>
+<p>
+O átomo é a menor parte da matéria. Ele é composto por três partículas:
+</p>
+<ul>
+<li>Prótons (positivos)</li>
+<li>Nêutrons (neutros)</li>
+<li>Elétrons (negativos)</li>
+</ul>
+<p>
+Exemplo: o hidrogênio possui apenas 1 próton.
+</p>
+
+<h2>Tabela periódica</h2>
+<p>
+A tabela periódica organiza todos os elementos químicos conhecidos. Ela facilita entender propriedades como:
+</p>
+<ul>
+<li>Metais (ex: ferro)</li>
+<li>Não metais (ex: oxigênio)</li>
+<li>Gases nobres (ex: hélio)</li>
+</ul>
+
+<h2>Ligações químicas</h2>
+<p>
+As ligações unem átomos para formar moléculas:
+</p>
+<ul>
+<li><b>Iônica:</b> transferência de elétrons (ex: sal)</li>
+<li><b>Covalente:</b> compartilhamento (ex: água)</li>
+<li><b>Metálica:</b> comum em metais</li>
+</ul>
+
+<h2>Reações químicas</h2>
+<p>
+São transformações onde novas substâncias surgem.
+Exemplo: quando ferro enferruja ou quando algo queima.
+</p>
+
+<button onclick="voltar()">Voltar</button>
+</div>
+
+<!-- PQO -->
+<div id="pqo" class="hidden content">
+<h2>Segurança em laboratório</h2>
+<p>
+Segurança é essencial na química. Sempre usar:
+</p>
+<ul>
+<li>Luvas</li>
+<li>Óculos de proteção</li>
+<li>Jaleco</li>
+</ul>
+<p>
+Isso evita acidentes com produtos químicos.
+</p>
+
+<h2>Equipamentos</h2>
+<ul>
+<li><b>Becker:</b> usado para misturas</li>
+<li><b>Proveta:</b> mede volume</li>
+<li><b>Erlenmeyer:</b> usado em reações</li>
+</ul>
+
+<h2>Organização</h2>
+<p>
+Um laboratório organizado evita erros e acidentes.
+Nunca misture substâncias sem saber o que está fazendo.
+</p>
+
+<button onclick="voltar()">Voltar</button>
+</div>
+
+<!-- PEQ -->
+<div id="peq" class="hidden content">
+<h2>Processos industriais</h2>
+<p>
+São usados para transformar matéria-prima em produtos.
+Exemplo: produção de gasolina ou alimentos.
+</p>
+
+<h2>Transformações</h2>
+<ul>
+<li><b>Físicas:</b> não mudam a substância</li>
+<li><b>Químicas:</b> criam novas substâncias</li>
+</ul>
+
+<h2>Eficiência</h2>
+<p>
+Na indústria, o objetivo é produzir mais gastando menos.
+Isso envolve planejamento e tecnologia.
+</p>
+
+<button onclick="voltar()">Voltar</button>
+</div>
+
+<!-- MICRO -->
+<div id="micro" class="hidden content">
+<h2>Microrganismos</h2>
+<p>
+São seres microscópicos como bactérias e fungos.
+Alguns são úteis, outros podem causar doenças.
+</p>
+
+<h2>Fermentação</h2>
+<p>
+Processo onde microrganismos transformam substâncias.
+Exemplo:
+</p>
+<ul>
+<li>Pão (fermento)</li>
+<li>Álcool</li>
+<li>Iogurte</li>
+</ul>
+
+<h2>Aplicações</h2>
+<p>
+Muito usados na indústria:
+</p>
+<ul>
+<li>Medicamentos</li>
+<li>Alimentos</li>
+<li>Biocombustíveis</li>
+</ul>
+
+<button onclick="voltar()">Voltar</button>
+</div>
+
+<script>
+function abrir(id){
+  document.getElementById('menu').style.display='none';
+  document.getElementById(id).style.display='block';
+}
+
+function voltar(){
+  document.querySelectorAll('.content').forEach(e=>e.style.display='none');
+  document.getElementById('menu').style.display='grid';
+}
+</script>
+
+</body>
+</html>
